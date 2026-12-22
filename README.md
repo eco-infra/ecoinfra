@@ -1,3 +1,14 @@
+⚠️ DEPRECATED. NO LONGER MAINTAINED
+
+eco-infra is moving in a new direction, focusing on AI efficiency and sustainability.
+
+As a result, this Terraform emissions analysis CLI is no longer actively maintained. No further feature development, updates or support are planned.
+
+The repository remains publicly available for reference, but we recommend against relying on it for new production deployments.
+
+Thank you to everyone who has explored the project and supported eco-infra.
+
+
 ![Eco-Infra Logo](./logo.svg)
 
 **ecoinfra** is a powerful tool that helps you predict, assess, and reduce the environmental impact of your cloud
